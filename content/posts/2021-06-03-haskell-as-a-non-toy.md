@@ -56,7 +56,7 @@ comment = true
 
 我可以继续掩耳盗铃，说这个文章的例子过于矫揉造作。不过我觉得这不是正确的态度，正确的态度应该是真正地理解为什么 GHC 表现这么差。我暂时没兴趣继续深挖下去，就暂且留着这个坑好了。
 
-Haskell 的用户态纤程就是有栈协程。这个模型可以说是非常符合直觉的。不过我一开始有点困惑为什么 Haskell 本身没用 delimited continuation 来建模这个事情，而是要做一个 primitive，后来才发现原来这个新模型是 [2006 年才提出的](http://lambda-the-ultimate.org/node/1435)，Concurrent Haskell 是 20 世纪的设计了。
+Haskell 的用户态纤程就是有栈协程。这个模型可以说是非常符合直觉的。不过我一开始有点困惑为什么 Haskell 本身没用 delimited continuation 来建模这个事情，而是要做一个 primitive，后来才发现原来这个新模型是 [{{ year(y=2006) }} 年才提出的](http://lambda-the-ultimate.org/node/1435)，Concurrent Haskell 是 20 世纪的设计了。
 
 总而言之，我认为 Haskell 的并发实现可以用，但不是最好的实现。它没法和 Go、.NET、JVM 竞争，但远远好于 Python。
 

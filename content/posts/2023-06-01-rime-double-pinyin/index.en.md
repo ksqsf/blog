@@ -54,7 +54,7 @@ We will create a Rime schema called `lizi` ("example").
 
 ### A Full-code Table for Single Characters with Auxiliary Codes
 
-In 2013, Fuzhen introduced [an auxiliary-code method](https://tieba.baidu.com/p/2094178562) on the Rime forum. The basic idea is to append shape auxiliary codes to each character's phonetic code. We use exactly the same method to make a full-code table for single characters.
+In {{ year(y=2013) }}, Fuzhen introduced [an auxiliary-code method](https://tieba.baidu.com/p/2094178562) on the Rime forum. The basic idea is to append shape auxiliary codes to each character's phonetic code. We use exactly the same method to make a full-code table for single characters.
 
 ```yaml
 # File: lizi.dict.yaml

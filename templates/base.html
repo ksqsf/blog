@@ -36,5 +36,25 @@
             <small><a href="{{ get_url(path="rss.xml", lang=lang, trailing_slash=false) }}">RSS</a></small>
 {% block footer %}{% endblock %}
         </footer>
+        <script>
+         (() => {
+             const rtf = new Intl.RelativeTimeFormat(document.documentElement.lang || "en", { numeric: "auto" });
+             const now = new Date();
+             for (const t of document.querySelectorAll("time[datetime]")) {
+                 const s = t.getAttribute("datetime");
+                 if (/^\d{4}$/.test(s)) {
+                     t.title = rtf.format(+s - now.getFullYear(), "year");
+                     continue;
+                 }
+                 const d = new Date(s);
+                 if (isNaN(d)) continue;
+                 const days = (d - now) / 864e5;
+                 const [v, u] = Math.abs(days) >= 365 ? [days / 365, "year"]
+                              : Math.abs(days) >= 30  ? [days / 30, "month"]
+                              : [days, "day"];
+                 t.title = rtf.format(Math.trunc(v), u);
+             }
+         })();
+        </script>
     </body>
 </html>

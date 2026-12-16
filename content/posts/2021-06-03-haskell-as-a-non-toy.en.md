@@ -58,7 +58,7 @@ Writing this program also made me feel better about myself. It used monad transf
 
 I could keep covering my ears and say the article's example was contrived, but I do not think that is the right attitude. The right attitude is to really understand why GHC performs poorly here. I am not interested in digging deeper for now, so I will leave this hole open.
 
-Haskell's user-space threads are stackful coroutines. This model is very intuitive. At first I wondered why Haskell did not model this with delimited continuations and instead made it a primitive, but later I learned that the newer model was only [proposed in 2006](http://lambda-the-ultimate.org/node/1435), while Concurrent Haskell is a design from the twentieth century.
+Haskell's user-space threads are stackful coroutines. This model is very intuitive. At first I wondered why Haskell did not model this with delimited continuations and instead made it a primitive, but later I learned that the newer model was only [proposed in {{ year(y=2006) }}](http://lambda-the-ultimate.org/node/1435), while Concurrent Haskell is a design from the twentieth century.
 
 In short, I think Haskell's concurrency implementation is usable, but not the best. It cannot compete with Go, .NET, or the JVM, but it is far better than Python.
 

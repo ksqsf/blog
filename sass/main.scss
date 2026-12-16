@@ -346,3 +346,9 @@ div.embed-bilibili {
         top: 0;
     }
 }
+
+time[title] {
+    text-decoration: underline dotted;
+    text-underline-offset: 0.2em;
+    cursor: help;
+}
